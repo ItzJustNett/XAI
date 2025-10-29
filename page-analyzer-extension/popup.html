@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google Page Analyzer</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Page Analyzer</h1>
+      <p class="subtitle">Ask questions about this page</p>
+    </header>
+
+    <div class="page-info" id="pageInfo">
+      <div class="loading">Analyzing page...</div>
+    </div>
+
+    <div class="question-section">
+      <div class="preset-questions">
+        <h3>Quick Questions:</h3>
+        <button class="preset-btn" data-question="What is this page about?">What is this page about?</button>
+        <button class="preset-btn" data-question="Summarize the main points">Summarize the main points</button>
+        <button class="preset-btn" data-question="What are the key takeaways?">What are the key takeaways?</button>
+        <button class="preset-btn" data-question="List any important dates or numbers">List important dates/numbers</button>
+      </div>
+
+      <div class="custom-question">
+        <h3>Ask Your Own:</h3>
+        <textarea id="questionInput" placeholder="Type your question here..." rows="3"></textarea>
+        <button id="askButton" class="primary-btn">Ask Question</button>
+      </div>
+    </div>
+
+    <div class="answer-section" id="answerSection" style="display: none;">
+      <h3>Answer:</h3>
+      <div id="answerContent" class="answer-content"></div>
+      <button id="clearAnswer" class="secondary-btn">Clear</button>
+    </div>
+
+    <div class="actions">
+      <button id="refreshAnalysis" class="secondary-btn">Refresh Analysis</button>
+      <button id="copyAnswer" class="secondary-btn" style="display: none;">Copy Answer</button>
+    </div>
+  </div>
+
+  <script src="js/popup.js"></script>
+</body>
+</html>
